@@ -30,4 +30,4 @@ Diseñamos una experiencia fluida para que ni el artista ni el cliente necesiten
 
 Para conocer más a fondo los detalles del proyecto, explora las secciones disponibles:
 
-* **[Planteamiento](./Planteamiento):** Requisitos formales, problema detallado, objetivos y alcance académico/técnico.
+* **[Planteamiento](./Planteamiento del proyecto):** Requisitos formales, problema detallado, objetivos y alcance académico/técnico.
