@@ -22,8 +22,8 @@ En los canales actuales no existe un registro inmutable que certifique quién cr
 
 Esta situación evidencia la necesidad de una plataforma que no solo optimice el flujo de gestión de los encargos, sino que integre la tecnología blockchain (a través de contratos inteligentes y/o certificados de autenticidad) para garantizar la protección y la propiedad de las piezas artísticas.
 
+![Flujograma](https://github.com/KegyllenArt-PPI/KegyllenArt/blob/main/docs/binarios/flujograma.png?raw=true)
 ---
-
 ## 1.3. Objetivo General
 
 Desarrollar una plataforma web integral para la gestión, contratación y protección de comisiones artísticas digitales que utilice la tecnología blockchain a través de librerías Web3 (como ethers.js) y proveedores de nodos RPC para garantizar la autenticidad, trazabilidad y protección de la propiedad intelectual de las obras.
