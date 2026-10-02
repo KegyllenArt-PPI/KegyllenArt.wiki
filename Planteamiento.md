@@ -50,3 +50,10 @@ El sistema abarcará los siguientes módulos funcionales:
 * **Módulo de Gestión de Usuarios y Autenticación:** Registro y acceso simplificado con abstracción de monedero Web3.
 * **Módulo de Protección de Propiedad Intelectual e Identidad Digital:** Generación y registro del hash SHA-256 en blockchain.
 * **Módulo de Gestión de Comisiones:** Seguimiento completo de solicitudes, estados de entrega y confirmaciones entre artista y cliente.
+
+## 1.6. Diseño de la Solución
+
+### Arquitectura del Sistema
+A continuación se presenta la arquitectura general que soporta la solución propuesta:
+
+![Arquitectura del Sistema](https://github.com/KegyllenArt-PPI/KegyllenArt/blob/main/docs/binarios/arquitectura_kegyllen.png?raw=true)
